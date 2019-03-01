@@ -1,1 +1,1 @@
-Property of Bigtuna.io
+© 2019 Bigtuna.io
