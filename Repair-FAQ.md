@@ -19,3 +19,6 @@
 **5. Which soldering station do you recommend?**
 
    [Hakko 888D](https://www.amazon.com/dp/B00ANZRT4M/ref=cm_sw_r_tw_dp_U_x_TcvECbDTCWH9S) series is great. My one and only at the moment.
+
+**6. Does the orientation of MCU matter when I solder?**
+    Absolutely! Look for the dimple (little dot) on both the PCB and the MCU.
