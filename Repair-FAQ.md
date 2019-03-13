@@ -20,10 +20,10 @@
 
    [Hakko 888D](https://www.amazon.com/dp/B00ANZRT4M/ref=cm_sw_r_tw_dp_U_x_TcvECbDTCWH9S) series is great. My one and only at the moment.
 
-**6. Does the orientation of MCU matter when I solder?**
-    
-    Absolutely! Look for the dimple (little dot) on both the PCB and the MCU.
+**6. Does the orientation of MCU matter when I solder?** 
 
-**7. Only outer RGBs are lighting up. How do I control the inner LEDs?**
-    
-    You need a solder bridge or a 0 ohm resistor on *RGB_EXT*.
+   Absolutely! Look for the dimple (little dot) on both the PCB and the MCU.
+
+**7. Only outer RGBs are lighting up. How do I control the inner LEDs?** 
+
+   You need a solder bridge or a 0 ohm resistor on *RGB_EXT*.
