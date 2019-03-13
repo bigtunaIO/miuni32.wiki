@@ -22,3 +22,6 @@
 
 **6. Does the orientation of MCU matter when I solder?**
     Absolutely! Look for the dimple (little dot) on both the PCB and the MCU.
+
+**7. Only outer RGBs are lighting up. How do I control the inner LEDs?**
+    You need a solder bridge or a 0 ohm resistor on *RGB_EXT*.
